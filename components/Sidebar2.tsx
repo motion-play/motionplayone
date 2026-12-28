@@ -56,6 +56,9 @@ const handleSignOut = async () => {
 
   const [isOpen, setIsOpen] = useState(false)
 
+  // The front page ships its own header and navigation.
+  if (pathname === '/') return null
+
   return (
     <>
       {/* Toggle Button */}
